@@ -3807,7 +3807,10 @@ useEffect(() => {
   }
 }, [])
 
-  const canRun = useMemo(() => files.length >= 2, [files])
+  const canRun = useMemo(
+  () => files.length >= (currentRace === 13 ? 1 : 2),
+  [files, currentRace]
+)
   const effectiveGara = useMemo(() => {
   const detected = String(unionMeta.gara || "").trim()
   return String(manualGaraOverride || detected || "").trim()
@@ -11077,10 +11080,11 @@ async function run(targetLeague?: ChampionshipLeagueKey) {
 
   try {
     const fd = new FormData()
-    for (const f of files) fd.append("files", f)
-      fd.append("shortLobbyMode", String(shortLobbyMode))
+for (const f of files) fd.append("files", f)
+fd.append("shortLobbyMode", String(shortLobbyMode))
+fd.append("grandFinalMode", String(currentRace === 13))
 
-    const res = await fetch("/api/albixximo", { method: "POST", body: fd })
+const res = await fetch("/api/albixximo", { method: "POST", body: fd })
     const data = await res.json()
     console.log("🟠 PRT DEBUG API RAW", data)
 
@@ -12731,7 +12735,9 @@ const lastCreatedMovementText = useMemo(() => {
 
     {!canRun && (
   <div style={{ fontSize: 12, opacity: 0.75 }}>
-    Seleziona almeno 2 immagini (Quali + Gara).
+    {currentRace === 13
+  ? "Seleziona 1 o 2 immagini di gara (Grand Final)."
+  : "Seleziona almeno 2 immagini (Quali + Gara)."}
   </div>
 )}
 </div>

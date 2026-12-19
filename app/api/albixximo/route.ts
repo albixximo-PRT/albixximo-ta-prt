@@ -1704,6 +1704,9 @@ export async function POST(req: NextRequest) {
     const shortLobbyMode =
   String(formData.get("shortLobbyMode") || "").toLowerCase() === "true"
 
+const grandFinalMode =
+  String(formData.get("grandFinalMode") || "").toLowerCase() === "true"
+
     if (!files.length) {
       return Response.json({ error: "Nessun file ricevuto" }, { status: 400 })
     }
@@ -1760,7 +1763,7 @@ export async function POST(req: NextRequest) {
       const text = ocr.text
       allTexts.push(text)
 
-      const kind = classifyText(text)
+      const kind = grandFinalMode ? "race" : classifyText(text)
       const U = (text || "").toUpperCase()
       const hasRaceHeaders = U.includes("TEMPO") || U.includes("PENALIT") || U.includes("PENALITA")
 
@@ -2094,7 +2097,7 @@ const tempoQualifica =
 
     const qualiFound = outTable.filter((r) => (r.tempoQualifica || "").trim().length > 0).length
     const qualiMissing = Math.max(0, outTable.length - qualiFound)
-    const qualiComplete = qualiMissing === 0
+    const qualiComplete = grandFinalMode || qualiMissing === 0
 
     const warning = qualiComplete
       ? ""
