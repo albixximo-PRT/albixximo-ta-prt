@@ -1,0 +1,20 @@
+[
+  {
+    "pilot": "gigimcrae",
+    "code": "P01",
+    "lap": "01",
+    "timing": "02:09",
+    "reason": "Contatto con perdita di posizioni (0)",
+    "sanction": "Ammonizione",
+    "type": "ammonition"
+  },
+  {
+    "pilot": "Leoluc_25",
+    "code": "P15",
+    "lap": "01",
+    "timing": "00:39",
+    "reason": "Ottenimento della posizione mediante sorpasso scorretto",
+    "sanction": "+15 secondi",
+    "type": "time"
+  }
+]

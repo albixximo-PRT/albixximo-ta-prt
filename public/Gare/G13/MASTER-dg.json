@@ -1,0 +1,83 @@
+[
+  {
+    "pilot": "margotone",
+    "code": "P28",
+    "lap": "-",
+    "timing": "--:--",
+    "reason": "Errato o mancato utilizzo degli elementi grafici ufficiali PRT",
+    "sanction": "+5 secondi",
+    "type": "time"
+  },
+  {
+    "pilot": "xSamueLx",
+    "code": "P04",
+    "lap": "01",
+    "timing": "00:34",
+    "reason": "Contatto con perdita di posizioni (5-6)",
+    "sanction": "+15 secondi",
+    "type": "time"
+  },
+  {
+    "pilot": "The-Knipex",
+    "code": "P03",
+    "lap": "23",
+    "timing": "54:48",
+    "reason": "Contatto con perdita di posizioni (3-4)",
+    "sanction": "+10 secondi",
+    "type": "time"
+  },
+  {
+    "pilot": "The-Knipex",
+    "code": "P08",
+    "lap": "01",
+    "timing": "54:48",
+    "reason": "In aggiunta da P01 a P07 con danni ridotti",
+    "sanction": "+5 secondi",
+    "type": "time"
+  },
+  {
+    "pilot": "The-Knipex",
+    "code": "P10",
+    "lap": "01",
+    "timing": "54:48",
+    "reason": "In aggiunta da P01 a P07 non restituendo posizione",
+    "sanction": "+15 secondi",
+    "type": "time"
+  },
+  {
+    "pilot": "muffo007",
+    "code": "P02",
+    "lap": "01",
+    "timing": "02:10",
+    "reason": "Contatto con perdita di posizioni (1-2)",
+    "sanction": "+5 secondi",
+    "type": "time"
+  },
+  {
+    "pilot": "sissibabu",
+    "code": "P02",
+    "lap": "10",
+    "timing": "22:08",
+    "reason": "Contatto con perdita di posizioni (1-2)",
+    "sanction": "+5 secondi",
+    "type": "time"
+  },
+  {
+    "pilot": "sissibabu",
+    "code": "P08",
+    "lap": "10",
+    "timing": "22:08",
+    "reason": "In aggiunta da P01 a P07 con danni ridotti",
+    "sanction": "+5 secondi",
+    "type": "time"
+  },
+  {
+    "pilot": "sissibabu",
+    "code": "P10",
+    "lap": "10",
+    "timing": "22:08",
+    "reason": "In aggiunta da P01 a P07 non restituendo posizione",
+    "sanction": "+15 secondi",
+    "type": "time"
+  }
+]

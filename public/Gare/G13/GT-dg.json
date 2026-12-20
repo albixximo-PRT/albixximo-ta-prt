@@ -1,0 +1,29 @@
+[
+  {
+    "pilot": "giannivir64",
+    "code": "P21",
+    "lap": "01",
+    "timing": "00:42",
+    "reason": "Guida scorretta generica",
+    "sanction": "Ammonizione",
+    "type": "ammonition"
+  },
+  {
+    "pilot": "Prometh-x",
+    "code": "P28",
+    "lap": "-",
+    "timing": "--:--",
+    "reason": "Errato o mancato utilizzo degli elementi grafici ufficiali PRT",
+    "sanction": "+5 secondi",
+    "type": "time"
+  },
+  {
+    "pilot": "Prometh-x",
+    "code": "P15",
+    "lap": "01",
+    "timing": "00:58",
+    "reason": "Ottenimento della posizione mediante sorpasso scorretto",
+    "sanction": "+15 secondi",
+    "type": "time"
+  }
+]
